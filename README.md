@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | Harish S  | **Reg. No.:** | 212225040116 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |21 / 11 / 26 |
 
 ---
 
